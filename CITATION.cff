@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this PDF to Markdown converter in your research, RAG pipeline, or project, please cite it using the metadata below."
+title: "PDF to Markdown Converter in Python (Fast, Parallel & Resumable)"
+abstract: "High-speed Python CLI and library to convert large PDF documents into clean, LLM-ready Markdown (.md) using PyMuPDF4LLM, multi-core chunked parallelism, crash-safe atomic checkpoints, image extraction, and optional Tesseract OCR."
+type: software
+authors:
+  - given-names: "S. M. Nabil"
+    family-names: "Mushfique"
+    website: "https://nabil-portfolio-p2jg.vercel.app"
+repository-code: "https://github.com/nabilmushfique460/PDF-to-.MD-Using-Python"
+url: "https://github.com/nabilmushfique460/PDF-to-.MD-Using-Python"
+license: MIT
+keywords:
+  - pdf-to-markdown
+  - python
+  - pymupdf4llm
+  - pymupdf
+  - markdown-converter
+  - pdf-parser
+  - rag
+  - llm-data-pipeline
+  - ocr
+  - multiprocessing
+  - document-processing
+  - cli
